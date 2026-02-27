@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 /* ====================================
    THE FOOD PARK DHULE — script.js
 ==================================== */
@@ -229,34 +228,6 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(triggerCountUp, 600);
 
 });
-=======
-/* ====================================
-   THE FOOD PARK DHULE — script.js
-==================================== */
-
-document.addEventListener('DOMContentLoaded', () => {
-
-  // ============ THEME TOGGLE ============
-  const htmlEl = document.documentElement;
-  const themeToggle = document.getElementById('themeToggle');
-  const themeIcon = document.getElementById('themeIcon');
-
-  // Load saved preference
-  const savedTheme = localStorage.getItem('fp-theme') || 'light';
-  htmlEl.setAttribute('data-theme', savedTheme);
-  updateThemeIcon(savedTheme);
-
-  themeToggle.addEventListener('click', () => {
-    const current = htmlEl.getAttribute('data-theme');
-    const next = current === 'light' ? 'dark' : 'light';
-    htmlEl.setAttribute('data-theme', next);
-    localStorage.setItem('fp-theme', next);
-    updateThemeIcon(next);
-  });
-
-  function updateThemeIcon(theme) {
-    themeIcon.className = theme === 'dark' ? 'fas fa-moon' : 'fas fa-sun';
-  }
 
   // ============ NAVBAR SCROLL ============
   const navbar = document.getElementById('navbar');
@@ -460,4 +431,3 @@ document.addEventListener('DOMContentLoaded', () => {
   setTimeout(triggerCountUp, 600);
 
 });
->>>>>>> cca801b (Updated homepage and added menu page)
